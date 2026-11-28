@@ -1,0 +1,25 @@
+
+### Get all blogs
+GET http://localhost:3001/api/blogs
+
+
+### Add a comment to a blog
+POST http://localhost:3001/api/blogs/6aeb97e7c9f9a9fa646adc8c/comments
+Content-Type: application/json
+
+{
+  "comment": "Really interesting blog post!"
+}
+
+
+### Add another comment
+POST http://localhost:3001/api/blogs/6aeb97e7c9f9a9fa646adc8c/comments
+Content-Type: application/json
+
+{
+  "comment": "Thanks for sharing!"
+}
+
+
+### Get all blogs again to verify comments
+GET http://localhost:3001/api/blogs
